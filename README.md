@@ -6,6 +6,11 @@ MavSide was selected for presentation at the CADSCOM 2026 Student Showcase, orga
 
 **Live demo:** https://yajing5027.github.io/MavSide/
 
+<p align="center">
+  <a href="https://yajing5027.github.io/MavSide/"><img src="docs/demo.gif" alt="MavSide: a simulated helper walking a campus route" width="49%"></a>
+  <a href="https://yajing5027.github.io/MavSide/"><img src="docs/demo-2.gif" alt="MavSide: browsing shops, placing an order and accepting a task" width="49%"></a>
+</p>
+
 <p align="center"><img src="poster.png" alt="MavSide campus services project poster" width="1200" style="max-width:100%;height:auto;"></p>
 
 ## Overview
